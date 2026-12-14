@@ -29,5 +29,3 @@ across 6 Indian cities (Mumbai, New Delhi, Bengaluru, Hyderabad, Chennai, Kolkat
 - Mumbai and New Delhi earn 48.2% of revenue.
 - No-deposit bookings cancel at 26.5% vs 8.6% for non-refundable.
 
-## Report
-See the full project report: [Hotel_Dashboard_Project_Report.pdf](Hotel_Dashboard_Project_Report.pdf)
